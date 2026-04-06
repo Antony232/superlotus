@@ -1,0 +1,14 @@
+.git/
+.idea/
+.vscode/
+.pytest_cache/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+.env
+cache/
+cache2/
+preview_output/
+market_images/
+htmlcov/
+.coverage

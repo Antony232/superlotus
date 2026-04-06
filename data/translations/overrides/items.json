@@ -1,0 +1,50 @@
+{
+  "glaive_prime_set": {
+    "zh": "战刃 Prime 一套",
+    "aliases": ["战刃P一套", "战刃 Prime", "战刃P"]
+  },
+  "soma_prime": {
+    "zh": "圣装 索玛",
+    "aliases": ["索玛P", "圣装索玛", "索玛Prime"]
+  },
+  "nikana_prime_set": {
+    "zh": "侍刃 Prime 一套",
+    "aliases": ["侍刃P一套", "侍刃P", "侍刃 Prime"]
+  },
+  "acceltra_prime_set": {
+    "zh": "迅发电浆炮 Prime 一套",
+    "aliases": ["迅发电浆炮Prime一套", "迅发电浆炮P一套", "迅发电浆炮Prime", "迅发电浆炮P"]
+  },
+  "acceltra_prime_barrel": {
+    "zh": "迅发电浆炮 Prime 枪管",
+    "aliases": ["迅发电浆炮Prime枪管", "迅发电浆炮P枪管"]
+  },
+  "acceltra_prime_receiver": {
+    "zh": "迅发电浆炮 Prime 枪机",
+    "aliases": ["迅发电浆炮Prime枪机", "迅发电浆炮P枪机"]
+  },
+  "acceltra_prime_stock": {
+    "zh": "迅发电浆炮 Prime 枪托",
+    "aliases": ["迅发电浆炮Prime枪托", "迅发电浆炮P枪托"]
+  },
+  "corvas_prime_set": {
+    "zh": "黑鸦 Prime 一套",
+    "aliases": ["黑鸦Prime", "黑鸦P", "黑鸦Prime一套", "黑鸦P一套"]
+  },
+  "velox_prime_set": {
+    "zh": "逐电 Prime 一套",
+    "aliases": ["逐电Prime", "逐电P", "逐电Prime一套", "逐电P一套"]
+  },
+  "cedo_prime_set": {
+    "zh": "塞多 Prime 一套",
+    "aliases": ["塞多Prime", "塞多P", "塞多Prime一套", "塞多P一套"]
+  },
+  "nautilus_prime_set": {
+    "zh": "鹦鹉螺 Prime 一套",
+    "aliases": ["鹦鹉螺Prime", "鹦鹉螺P", "鹦鹉螺Prime一套", "鹦鹉螺P一套"]
+  },
+  "epitaph_prime_set": {
+    "zh": "葬铭 Prime 一套",
+    "aliases": ["葬铭Prime", "葬铭P", "葬铭Prime一套", "葬铭P一套"]
+  }
+}

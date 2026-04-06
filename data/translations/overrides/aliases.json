@@ -1,0 +1,32 @@
+{
+  "item_aliases": {
+    "战刃套": "glaive_prime_set",
+    "索玛套": "soma_prime",
+    "侍刃套": "nikana_prime_set",
+    "迅发电浆炮prime": "acceltra_prime_set",
+    "迅发电浆炮p": "acceltra_prime_set",
+    "迅发电浆炮prime一套": "acceltra_prime_set",
+    "迅发电浆炮p一套": "acceltra_prime_set",
+    "迅发电浆炮prime枪管": "acceltra_prime_barrel",
+    "迅发电浆炮p枪管": "acceltra_prime_barrel",
+    "迅发电浆炮prime枪机": "acceltra_prime_receiver",
+    "迅发电浆炮p枪机": "acceltra_prime_receiver",
+    "迅发电浆炮prime枪托": "acceltra_prime_stock",
+    "迅发电浆炮p枪托": "acceltra_prime_stock",
+    "黑鸦prime": "corvas_prime_set",
+    "黑鸦p": "corvas_prime_set",
+    "逐电prime": "velox_prime_set",
+    "逐电p": "velox_prime_set",
+    "塞多prime": "cedo_prime_set",
+    "塞多p": "cedo_prime_set",
+    "鹦鹉螺prime": "nautilus_prime_set",
+    "鹦鹉螺p": "nautilus_prime_set",
+    "葬铭prime": "epitaph_prime_set",
+    "葬铭p": "epitaph_prime_set"
+  },
+  "node_aliases": {
+    "地球希图斯": "SolNode801",
+    "金星福尔图娜": "SolNode706",
+    "扎里曼节点": "CrewBattleNode505"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "SolNode801": {
+    "zh": "地球 - 希图斯",
+    "aliases": ["希图斯", "Cetus"]
+  },
+  "SolNode706": {
+    "zh": "金星 - 福尔图娜",
+    "aliases": ["福尔图娜", "Fortuna"]
+  },
+  "CrewBattleNode505": {
+    "zh": "扎里曼 - 天使节点",
+    "aliases": ["扎里曼", "Zariman"]
+  }
+}
